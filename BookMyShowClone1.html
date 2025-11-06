@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>BookMyShowCloneApp</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        *{
+            font-family: sans-serif;
+        }
+        #logo{
+            height: 45px;
+            position: relative;
+            top: -18px;
+            left: 64px;
+        }
+        #sbar{
+            height: 12px;
+            width: 220px;
+            font-size: 5.5px;
+            border: 0.6px solid #f0ebed;
+            border-radius: 2px;
+            color: #999697;
+            position: relative;
+            left: 68px;
+            top: -39px;
+            outline: none;
+            
+        }
+        #sicon{
+            font-size: 8px;
+            color:#999697;
+            position: relative;
+            top: -36.5px;
+            left: -159px;
+        }
+        #city{
+            border: none;
+            font-size: 5.5px;
+            position: relative;
+            top: -39px;
+            left: 170px;
+            outline: none;
+        }
+        #btn{
+            font-size: 5px;
+            height: 11px;
+            width: 28px;
+            position: relative;
+            top: -39.5px;
+            left: 170px;
+            background-color: #eb4d72;
+            border: none;
+            color: white;
+            border-radius: 2px;
+        }
+        #btn:hover{
+            color: black;
+            background-color: white;
+        }
+        #btn:active{
+            color: white;
+            background-color: #eb4d72;
+        }
+        #micon{
+            font-size: 10px;
+            position: relative;
+            top: -36px;
+            left: 172px;
+            color: #999697;
+        }
+        .SecondHeader{
+            background-color: #faf8f7;
+            height: 16px;
+            width: 642px;
+            position: relative;
+            left: -10px;
+            top: -33px;
+            font-size: 5.5px;  
+        }
+        #ri:link{
+            color: black;
+            position: relative;
+            top: 5px;
+            left: 74px;
+            text-decoration: none;
+        }
+        #ri:visited{
+            color: black;
+        }
+        #ri:hover{
+            color: #eb4d72;
+        }
+        #li:link{
+            color: black;
+            position: relative;
+            top: 5px;
+            left: 74px;
+            text-decoration: none;
+            position: relative;
+            left: 300px;
+            font-size: 5px;
+        }
+        #li:visited{
+            color: black;
+        }
+        #li:hover{
+            color: #eb4d72;
+        }
+        .ThirdDiv{
+            height: 127px;
+            width: 642px;
+            background-color: #f0f0ed;
+            position: relative;
+            left: -10px;
+            top: -33px;
+        }
+        #firstimg{
+            height: 115px;
+            border-radius: 4px;
+            position: relative;
+            top: 6px;
+            left: 77px;
+        }
+        #secimg{
+            height: 115px;
+            border-top-right-radius: 4px;
+            border-bottom-right-radius: 4px;
+            position: relative;
+            top: 6px;
+            left: -480px;
+        }
+        #thirdimg{
+            height: 115px;
+            border-top-left-radius: 4px;
+            border-bottom-left-radius: 4px;
+            position: relative;
+            top: 6px;
+            left: 11.5px;
+        }
+        #arrl{
+            color: #c4c1c0;
+            font-size: 20px;
+            position: relative;
+            top: -70px;
+            left: 2px;
+        }
+        #arrr{
+            color: #c4c1c0;
+            font-size: 20px;
+            position: relative;
+            top: -70px;
+            right: -596px;
+
+        }
+        #doticon{
+            font-size: 20px;
+            color: #c4c1c0;
+            position: relative;
+            top: -18px;
+            left: 253px;
+        }
+        .FourthDiv{
+            background-color: white;
+            color: #262525;
+            height: 227px;
+            width: 642px;
+            position: relative;
+            top: -60px;
+            left: -10px;
+        }
+        #head1{
+            font-size: 10px;
+            position: relative;
+            left: 75px;
+            top: 13px;
+        }
+        #arricon{
+            font-size: 15px;
+            color: #7a7878;
+            background-color:#e5e2e3;
+            border-radius: 2px;
+            position: relative;
+            top: -940px;
+            left: 545px;
+        }
+        #fourthimg{
+            height: 150px;
+            width: 85px;
+            position: relative;
+            left: 75px;
+            top: -4px;
+        }
+        .Kantara{
+            background-color:white;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-10px;
+            left: 75px;
+        }
+        #KantaraDes{
+            color: gray;
+            font-size: 7px;
+            position: relative;
+            top: -2px;
+        }
+        #fifthimg{
+            height: 150px;
+            width: 85px;
+            position: relative;
+            left: 173px;
+            top: -204px;
+        }
+        .Tron{
+            background-color: white;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-209px;
+            left: 173px;
+        }
+        #TronDes{
+            color: gray;
+            font-size: 7px;
+            position: relative;
+            top: -2px;
+        }
+        #sixthimg{
+            height: 150px;
+            width: 85px;
+            position: relative;
+            left: 270px;
+            top: -403px;
+        }
+        .Sunny{
+            background-color: white;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-409px;
+            left: 270px;
+        }
+        #SunnyDes{
+            color: gray;
+            font-size: 7px;
+            position: relative;
+            top: -2px;
+        }
+        #seventhimg{
+            height: 150px;
+            width: 85px;
+            position: relative;
+            left: 367px;
+            top: -602px;
+        }
+        .Idli{
+            background-color: white;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-608px;
+            left: 368px;
+        }
+        #IdliDes{
+            color: gray;
+            font-size: 7px;
+            position: relative;
+            top: -2px;
+        }
+        #eighthimg{
+            height: 151px;
+            width: 85px;
+            position: relative;
+            left: 466px;
+            top: -802px;
+        }
+        .Og{
+            background-color: white;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-808px;
+            left: 466px;
+        }
+        #OgDes{
+            color: gray;
+            font-size: 7px;
+            position: relative;
+            top: -2px;
+        }
+        #Streamimg{
+            height: 45px;
+            width: 480px;
+            position: relative;
+            left: 63px;
+            top: -40px;
+        }
+        .FifthDiv{
+            background-color: white;
+            color: #262525;
+            height: 130px;
+            position: relative;
+            top: -33px;
+        }
+        #head2{
+            font-size: 9px;
+            position: relative;
+            left: 63px;
+            top: 3px;
+        }
+        #iccimg{
+            height: 85px;
+            width: 85px;
+            position: relative;
+            left: 64px;
+            top: -15px;
+        }
+        #comimg{
+            height: 85px;
+            width: 85px;
+            position: relative;
+            left: 70px;
+            top: -15px;
+        }
+        #parkimg{
+            height: 85px;
+            width: 85px;
+            position: relative;
+            left: 80px;
+            top: -15px;
+        }
+        #theatreimg{
+            height: 85px;
+            width: 85px;
+            position: relative;
+            left: 90px;
+            top: -15px;
+        }
+        #workshopimg{
+            height: 85px;
+            width: 85px;
+            position: relative;
+            left: 100px;
+            top: -15px;
+        }
+        #arricon2{
+            font-size: 15px;
+            color: #7a7878;
+            background-color:#e5e2e3;
+            border-radius: 2px;
+            position: relative;
+            top: -50px;
+            left: 90px;
+        }
+        .SixthDiv{
+            background-color: rgb(43, 49, 72);
+            height: 250px;
+            width: 640px;
+            position: relative;
+            top: -40px;
+            left: -10px;
+        }
+        #premiereimg{
+            height: 35px;
+            width: 135px;
+            position: relative;
+            top: 10px;
+            left: 72px;
+        }
+        #head3{
+            color: white;
+            font-size: 9px;
+            position: relative;
+            left: 72px;
+            top: -8px;
+        }
+        #para1{
+            color: white;
+            font-size: 5.5px;
+            position: relative;
+            left: 72px;
+            top: -28px;
+        }
+        #vacancesimg{
+            height: 140px;
+            width: 90px;
+            position: relative;
+            top: -33px;
+            left: 72px;
+        }
+        #baapimg{
+            height: 140px;
+            width: 90px;
+            position: relative;
+            top: -33px;
+            left: 75px;
+        }
+        #anthimaimg{
+            height: 140px;
+            width: 90px;
+            position: relative;
+            top: -33px;
+            left: 78px;
+
+        }
+        #nobodyimg{
+            height: 140px;
+            width: 90px;
+            position: relative;
+            top: -33px;
+            left: 81px;
+        }
+        #duniyaimg{
+            height: 140px;
+            width: 90px;
+            position: relative;
+            top: -33px;
+            left: 84px;
+        }
+        .premiereDiv1{
+            background-color: rgb(43, 49, 72);
+            color: white;
+            font-size: 8px;
+            height: 30px;
+            width: 90px;
+            position: relative;
+            top: -40px;
+            left: 72px;
+        }
+        .premiereDiv2{
+            background-color: rgb(43, 49, 72);
+            color: white;
+            font-size: 8px;
+            height: 30px;
+            width: 90px;
+            position: relative;
+            top: -78px;
+            left: 171px;
+        }
+        .premiereDiv3{
+            background-color: rgb(43, 49, 72);
+            color: white;
+            font-size: 8px;
+            height: 30px;
+            width: 90px;
+            position: relative;
+            top: -116px;
+            left: 269px;
+        }
+        .premiereDiv4{
+            background-color: rgb(43, 49, 72);
+            color: white;
+            font-size: 8px;
+            height: 30px;
+            width: 90px;
+            position: relative;
+            top: -154px;
+            left: 367px;
+        }
+        .premiereDiv5{
+            background-color: rgb(43, 49, 72);
+            color: white;
+            font-size: 8px;
+            height: 30px;
+            width: 90px;
+            position: relative;
+            top: -190px;
+            left: 466px;
+        }
+        #premierepara{
+            font-size: 7px;
+            position: relative;
+            top: -3px;
+        }
+        #arricon3{
+            font-size: 15px;
+            color: #7a7878;
+            background-color:#e5e2e3;
+            border-radius: 2px;
+            position: relative;
+            top: -307px;
+            left: 545px;
+        }
+        .SeventhDiv{
+            background-color: white;
+            height: 250px;
+            width: 640px;
+            position: relative;
+            top: -60px;
+            left: -10px;
+        }
+        .EighthDiv{
+            background-color:aliceblue;
+            height: 250px;
+            width: 640px;
+            position: relative;
+            top: -90px;
+            left: -10px;
+        }
+         .Kantara8{
+            background-color:aliceblue;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-10px;
+            left: 75px;
+        }
+        .Tron8{
+            background-color: aliceblue;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-209px;
+            left: 173px;
+        }
+        a:link{
+            text-decoration: none;
+        }
+        .Sunny8{
+            background-color: aliceblue;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-409px;
+            left: 270px;
+        }
+        .Idli8{
+            background-color: aliceblue;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-608px;
+            left: 368px;
+        }
+        .Og8{
+            background-color: aliceblue;
+            font-size: 7px;
+            height: 38px;
+            width: 85px;
+            position: relative;
+            top:-808px;
+            left: 466px;
+        }
+        .NinthDiv{
+            background-color: white;
+            height: 250px;
+            width: 640px;
+            position: relative;
+            top: -110px;
+            left: -10px;
+        }
+        .TenthDiv{
+            background-color: white;
+            height: 250px;
+            width: 640px;
+            position: relative;
+            top: -160px;
+            left: -10px;
+        }
+        .TrendDiv {
+            background-color: white;
+            font-size: 30px;
+            width: 642px;
+            position: relative;
+            left: -10px;
+            top: -170px;
+            padding: 15px 0 10px 0;
+        }
+
+        #headTrend {
+            font-size: 10px;
+            position: relative;
+            left: 75px;
+            top: -20px;
+            font-weight: bold;
+        }
+        .trendbox1{
+            width: 90px; 
+            height: 30px;
+            position: relative;
+            left: 75px;
+            top: -30px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+        .trendbox2{
+            width: 30px; 
+            height: 30px;
+            position: relative;
+            left: 178px;
+            top: -61px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+        .trendbox3{
+            width: 50px; 
+            height: 30px;
+            position: relative;
+            left: 220px;
+            top: -92px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+        .trendbox4{
+            width: 160px; 
+            height: 30px;
+            position: relative;
+            left: 75px;
+            top: -85px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+        .trendbox5{
+            width: 70px; 
+            height: 30px;
+            position: relative;
+            left: 248px;
+            top: -116px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+        .trendbox6{
+            width: 50px; 
+            height: 30px;
+            position: relative;
+            left: 330px;
+            top: -147px;
+            border: 0.5px solid #c9c8c8; 
+            border-radius: 2px;
+            background-color: white;
+            padding-left: 5px;
+        }
+
+        .trend-title {
+            color: #eb4d72;
+            font-size: 6px;
+            font-weight: bold;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .trend-category {
+            color: #999697;
+            font-size: 5px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .FootDiv{
+            background-color:#eae7e8;
+            height: 300px;
+            width: 640px;
+            position: relative;
+            left: -10px;
+            top: -300px;
+        }
+        #foot1img{
+            width: 640px;
+            position: relative;
+            top: 20px;
+        }
+        #footmidimg{
+            width: 640px;
+            position: relative;
+            top: 15px;
+        }
+        #foot2img{
+            width: 640px;
+            position: relative;
+            top: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="FirstHeader">
+        <img src="bookmyshow-logo-hd.webp" alt="bookmyshowLogo" id="logo">
+        <input type="text" placeholder="        Search for Movies, Events, Plays, Sports and Activities" id="sbar">
+        <span class="material-symbols-outlined" id="sicon">search</span>
+        <select id="city"><option>Bengaluru</option></select>
+        <button id="btn">Sign in</button>
+        <span class="material-symbols-outlined" id="micon">menu</span>
+    </div>
+    <div class="SecondHeader">
+        <a href="#" id="ri">Movies</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="ri">Stream</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="ri">Events</a>
+        &nbsp;&nbsp;&ensp; 
+        <a href="#" id="ri">Plays</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="ri">Sports</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="ri">Activities</a>
+        <a href="#" id="li">ListYourShow</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="li">Corporates</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="li">Offers</a>
+        &nbsp;&nbsp;&ensp;
+        <a href="#" id="li">Gift Cards</a>
+    </div>
+    <div class="ThirdDiv">
+        <a href="#"><img src="pic1" alt="rambocircus" id="firstimg"></a>
+        <a href="#"><img src="red.png" alt="indiatour" id="secimg"></a>
+        <a href="#"><img src="br.png" alt="publicnotice" id="thirdimg"></a>
+        <a href="#"><span class="material-symbols-outlined" id="arrl">keyboard_double_arrow_left</span></a>
+        <a href="#"><span class="material-symbols-outlined" id="arrr">keyboard_double_arrow_right</span></a>
+        <span class="material-symbols-outlined" id="doticon">more_horiz</span>
+    </div>
+    <div class="FourthDiv">
+        <h6 id="head1">Recommended Movies</h6>
+        <a href="#"><img src="kantarachap1.png" alt="Kantara" id="fourthimg"></a>
+        <div class="Kantara"><p><b>Kantara: A Legend Chapter-1</b></p>
+        <span><p id="KantaraDes">Adventure/Drama/Thriller</p></span></div>
+        <a href="#"><img src="tron.png" alt="Tron" id="fifthimg"></a>
+        <div class="Tron"><p><b>Tron: Ares</b></p>
+        <span><p id="TronDes">Action/Adventure/Sci-Fi</p></span></div>
+        <a href="#"><img src="sunny.png" alt="Sunny" id="sixthimg"></a>
+        <div class="Sunny"><p><b>Sunny Sanskari Ki Tulsi Kumari</b></p>
+        <span><p id="SunnyDes">Comedy/Romantic</p></span></div>
+        <a href="#"><img src="idlikadai.png" alt="Idli" id="seventhimg"></a>
+        <div class="Idli"><p><b>Idli Kadai</b></p>
+        <span><p id="IdliDes">Action/Drama/Family</p></span></div>
+        <a href="#"><img src="og.png" alt="Idli" id="eighthimg"></a>
+        <div class="Og"><p><b>They Call Him OG</b></p>
+        <span><p id="OgDes">Action/Crime/Drama/Thriller</p></span></div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon">keyboard_arrow_right</span></a>
+    </div>
+    <div class="StreamDiv">
+        <a href="#"><img src="Stream.png" alt="Stream" id="Streamimg"></a>
+    </div>
+    <div class="FifthDiv">
+        <h6 id="head2">The Best Of Live Events</h6>
+        <a href="#"><img src="icc.png" alt="ICC" id="iccimg"></a>
+        <a href="#"><img src="comedysh.png" alt="Comedyshow" id="comimg"></a>
+        <a href="#"><img src="park.png" alt="parkbookings" id="parkimg"></a>
+        <a href="#"><img src="theatre.png" alt="theatreshow" id="theatreimg"></a>
+        <a href="#"><img src="workshop.png" alt="workshoptickets" id="workshopimg"></a>
+        <a href="#"><span class="material-symbols-outlined" id="arricon2">keyboard_arrow_right</span></a>
+    </div>
+    <div class="SixthDiv">
+        <a href="#"><img src="premiere.png" alt="premiere" id="premiereimg"></a>
+        <h6 id="head3">Premieres</h6>
+        <p id="para1">Brand new releases every Friday</p>
+        <a href="#"><img src="vacances.png" alt="vacances" id="vacancesimg"></a>
+        <a href="#"><img src="baap.png" alt="baap" id="baapimg"></a>
+        <a href="#"><img src="anthima.png" alt="anthima" id="anthimaimg"></a>
+        <a href="#"><img src="nobody.png" alt="nobody" id="nobodyimg"></a>
+        <a href="#"><img src="duniya.png" alt="duniya" id="duniyaimg"></a>
+        <div class="premiereDiv1">
+            <p><b>Vacances Forcees</b></p>
+            <p id="premierepara">French</p>
+        </div>
+        <div class="premiereDiv2">
+            <p><b>Baap Manus</b></p>
+            <p id="premierepara">Marathi</p>
+        </div>
+        <div class="premiereDiv3">
+            <p><b>Anthima Kshanagalu</b></p>
+            <p id="premierepara">Kannada</p>
+        </div>
+        <div class="premiereDiv4">
+            <p><b>Nobody 2</b></p>
+            <p id="premierepara">English</p>
+        </div>
+        <div class="premiereDiv5">
+            <p><b>Duniyadari</b></p>
+            <p id="premierepara">Marathi</p>
+        </div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon3">keyboard_arrow_right</span></a>
+    </div>
+    <div class="SeventhDiv">
+        <h6 id="head1">Your Music Studio</h6>
+        <a href="#"><img src="noor.png" alt="Kantara" id="fourthimg"></a>
+        <div class="Kantara"><p><b>NOOR-e-DIWALI-HOUSE OF DOPAMINE</b></p>
+        <span><p id="KantaraDes">House Of Dopamine:
+            Bengaluru
+            Club Gigs
+        </p></span></div>
+        <a href="#"><img src="disco.png" alt="Tron" id="fifthimg"></a>
+        <div class="Tron"><p><b>SATURDAY DISCO DIWALI AT SKYDECK ROOFTOP</b></p>
+        <span><p id="TronDes">SkyDeck by Sherlock`s:
+            Bengaluru
+            Club Gigs
+        </p></span></div>
+        <a href="#"><img src="calvin.png" alt="Sunny" id="sixthimg"></a>
+        <div class="Sunny"><p><b>CALVIN HARRIS - Live in Bengaluru</b></p>
+        <span><p id="SunnyDes">Embassy International Riding School:
+            Bengaluru Concerts
+        </p></span></div>
+        <a href="#"><img src="manasa.png" alt="Idli" id="seventhimg"></a>
+        <div class="Idli"><p><b>Manasa Ganna Janaki Dhyaana</b></p>
+        <span><p id="IdliDes">Prestige Centre for Performing Arts:
+            Bengaluru
+            Concerts
+        </p></span></div>
+        <a href="#"><img src="bridge.png" alt="Idli" id="eighthimg"></a>
+        <div class="Og"><p><b>ROCKTOBERFEST 2025</b></p>
+        <span><p id="OgDes">Phoenix Market City, Whitefield:
+            Bengaluru Concerts
+        </p></span></div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon">keyboard_arrow_right</span></a>
+    </div>
+    <div class="EighthDiv">
+        <h6 id="head1">Outdoor Events</h6>
+        <a href="#"><img src="madhugiri.png" alt="Kantara" id="fourthimg"></a>
+        <div class="Kantara8"><p><b>Madhugiri Fort Sunrise Trek by Tripbae</b></p>
+        <span><p id="KantaraDes">Meeting Point - Tin Factory:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><img src="virdas.png" alt="Tron" id="fifthimg"></a>
+        <div class="Tron8"><p><b>VIR DAS - SOUNDS OF INDIA</b></p>
+        <span><p id="TronDes">Good Shepherd Auditorium:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><img src="kannada.png" alt="Sunny" id="sixthimg"></a>
+        <div class="Sunny8"><p><b>Karnataka Rajyostava: Sports Utsava 2025 - 5KM..</b></p>
+        <span><p id="SunnyDes">Decathlon Sports - Indiranagar:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><img src="ram.png" alt="Idli" id="seventhimg"></a>
+        <div class="Idli8"><p><b>HUMARE RAM Ft Ashutosh Rana and Rahull R Bhuchar</b></p>
+        <span><p id="IdliDes">Chowdiah Memorial Hall:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><img src="maxamini.png" alt="Idli" id="eighthimg"></a>
+        <div class="Og8"><p><b>Max Amini - Bengaluru</b></p>
+        <span><p id="OgDes">Good Shepherd Auditorium:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon">keyboard_arrow_right</span></a>
+    </div>
+    <div class="NinthDiv">
+        <h6 id="head1">The Latest Plays</h6>
+        <a href="#"><img src="bigm.png" alt="Kantara" id="fourthimg"></a>
+        <div class="Kantara"><p><b>Just Theatre Presents The Big M of Madness</b></p>
+        <span><p id="KantaraDes">English/Hindi/Kannada
+        </p></span></div>
+        <a href="#"><img src="bravely.png" alt="Tron" id="fifthimg"></a>
+        <div class="Tron"><p><b>Bravely Fought the Queen</b></p>
+        <span><p id="TronDes">English
+        </p></span></div>
+        <a href="#"><img src="mahakshatriya.png" alt="Sunny" id="sixthimg"></a>
+        <div class="Sunny"><p><b>Kala Samvaada - Mahakshatriya</b></p>
+        <span><p id="SunnyDes">English/Kannada
+        </p></span></div>
+        <a href="#"><img src="eureka.png" alt="Idli" id="seventhimg"></a>
+        <div class="Idli"><p><b>SANGEET DEV BABHALI (Marathi Play)</b></p>
+        <span><p id="IdliDes">Marathi
+        </p></span></div>
+        <a href="#"><img src="tejaswi.png" alt="Idli" id="eighthimg"></a>
+        <div class="Og"><p><b>Nanna Tejaswi</b></p>
+        <span><p id="OgDes">Kannada
+        </p></span></div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon">keyboard_arrow_right</span></a>
+    </div>
+
+    <div class="TenthDiv">
+         <h6 id="head1">Top Game and Sports Events</h6>
+        <a href="#"><img src="race.png" alt="Kantara" id="fourthimg"></a>
+        <div class="Kantara"><p><b>BANGALORE TURF CLUB LTD., (10.3)</b></p>
+        <span><p id="KantaraDes">
+            Bengaluru Turf Club: Bengaluru
+        </p></span></div>
+        <a href="#"><img src="breathe.png" alt="Tron" id="fifthimg"></a>
+        <div class="Tron"><p><b>Breathe india marathon</b></p>
+        <span><p id="TronDes">UB City Arena:
+            Bengaluru
+        </p></span></div>
+        <a href="#"><img src="trail.png" alt="Sunny" id="sixthimg"></a>
+        <div class="Sunny"><p><b>TRAIL BLAZERS VICTORY TRAIL MARATHON</b></p>
+        <span><p id="SunnyDes">Your Place and Your Time: Bengaluru
+        </p></span></div>
+        <a href="#"><img src="esports.png" alt="Idli" id="seventhimg"></a>
+        <div class="Idli"><p><b>E-Sports Competition: 2nd National Cultural Pythian..</b></p>
+        <span><p id="IdliDes">Koramangala Indoor Stadium: Bengaluru
+        </p></span></div>
+        <a href="#"><img src="horseride.png" alt="Idli" id="eighthimg"></a>
+        <div class="Og"><p><b>BANGALORE TURF CLUB - HORSE RIDING (10.2)</b></p>
+        <span><p id="OgDes">Bengaluru Turf Club: Bengaluru
+        </p></span></div>
+        <a href="#"><span class="material-symbols-outlined" id="arricon">keyboard_arrow_right</span></a>
+    </div>
+    <div class="TrendDiv">
+        <h6 id="headTrend">Trending Searches Right Now</h6>
+        <div class="trendabove">
+            <a href="#"><div class="trendbox1">
+                <p class="trend-title">Kantara: A Legend Chapter-1</p>
+                <p class="trend-category">Movies</p>
+            </div></a>
+            <a href="#"><div class="trendbox2">
+                <p class="trend-title">Dude</p>
+                <p class="trend-category">Movies</p>
+            </div></a>
+            <a href="#"><div class="trendbox3">
+                <p class="trend-title">Ravana Prabhu</p>
+                <p class="trend-category">Movies</p>
+            </div></a>
+        </div>
+
+        <div class="trendbelow">
+            <a href="#"><div class="trendbox4">
+                <p class="trend-title">Travis Scott: Circus Maximus Stadium Tour - Delhi</p>
+                <p class="trend-category">Events</p>
+            </div></a>
+            <a href="#"><div class="trendbox5">
+                <p class="trend-title">Baahubali: The Epic</p>
+                <p class="trend-category">Movies</p>
+            </div></a>
+            <a href="#"><div class="trendbox6">
+                <p class="trend-title">Telusu Kadha</p>
+                <p class="trend-category">Movies</p>
+            </div></a>
+        </div>
+    </div>
+    <div class="FootDiv">
+        <a href="#"><img src="foot1img.png" id="foot1img"></a>
+        <a href="#"><img src="footmid.png" id="footmidimg"></a>
+        <a href="#"><img src="foot2img.png" id="foot2img"></a>
+    </div>
+
+</body>
+</html>
